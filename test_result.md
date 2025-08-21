@@ -219,9 +219,6 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Legal Services API Endpoints"
-    - "Service Inquiry Form API"
-    - "Contact Form API"
     - "Services Page with Form"
     - "Contact Us Page"
   stuck_tasks: []
